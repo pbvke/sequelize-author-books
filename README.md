@@ -1,4 +1,4 @@
-# Author — Book
+# Author - Book
 
 Консольное приложение на Node.js, Sequelize и SQLite. Один автор может иметь несколько книг. Связь задана через `Author.hasMany(Book)` и `Book.belongsTo(Author)` с внешним ключом `authorId`.
 
